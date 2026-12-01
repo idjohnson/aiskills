@@ -8,17 +8,8 @@ description: >-
   Cloudflare (cloudflared) Quick Tunnel option to a Helm chart, Kubernetes
   deployment, or Docker Compose file.
 metadata:
-  version: "1.2.0"
-  tags:
-    - helm
-    - kubernetes
-    - docker
-    - docker-compose
-    - ngrok
-    - cloudflare
-    - cloudflared
-    - tunnel
-    - sidecar
+  version: "1.2.1"
+  tags: helm, kubernetes, docker, docker-compose, ngrok, cloudflare, cloudflared, tunnel, sidecar
 ---
 
 # Temporary Tunnels (`temptunnels`) Skill
